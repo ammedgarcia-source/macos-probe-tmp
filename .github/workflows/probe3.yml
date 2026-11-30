@@ -1,0 +1,11 @@
+name: probe3
+on: workflow_dispatch
+jobs:
+  xc:
+    runs-on: macos-15
+    steps:
+      - run: ls /Applications | grep -i '^Xcode' ; xcode-select -p
+  m26:
+    runs-on: macos-26
+    steps:
+      - run: sw_vers; ls /Applications | grep -i '^Xcode'
